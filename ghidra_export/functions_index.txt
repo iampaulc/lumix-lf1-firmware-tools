@@ -1,0 +1,9 @@
+# address	size	name
+0x00000000	4	Reset
+0x00000004	4	UndefinedInstruction
+0x00000008	4	SupervisorCall
+0x0000000c	4	PrefetchAbort
+0x00000010	4	DataAbort
+0x00000014	4	NotUsed
+0x00000018	4	IRQ
+0x0000001c	40	FIQ
